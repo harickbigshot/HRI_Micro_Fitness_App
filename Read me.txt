@@ -1,0 +1,36 @@
+
+HRI MicroChallenge Fitness App
+
+This repository contains the MIT App Inventor source file (.aia) and documentation for the HRI MicroChallenge Fitness App, which provides users with daily micro fitness challenges and tracks their completion status.
+
+Features
+- Daily fitness challenge fetch (e.g., "10 Pushups")
+- Easy-to-use interface with challenge status
+- Backend powered by Google Cloud Run REST API
+- Notification alerts for challenge completion
+
+Prerequisites
+- MIT App Inventor account (https://appinventor.mit.edu)
+- Android device (or emulator) to run the app
+- Internet access to connect with the Cloud Run service
+
+Getting Started
+1. Download the `.aia` file from this repository.
+2. Import into MIT App Inventor:
+   - Go to MIT App Inventor.
+   - Click `Projects` > `Import project (.aia) from my computer`.
+   - Select the downloaded `.aia` file.
+3. Open the project and customize if needed.
+
+Usage
+- Click **Get Today's Challenge** to fetch the latest fitness micro-challenge from the Cloud Run API.
+- Complete the challenge shown in the app.
+- Click **Mark as Done** after finishing the challenge. You’ll receive a completion notification.
+
+API Details
+- The app connects to the following Cloud Run service:
+  https://micro-fitness-app-5878634f7397.us-central1.run.app
+- This endpoint provides daily challenge information in JSON format.
+
+License
+This project is open source under the MIT License. See the `LICENSE` file for details.
